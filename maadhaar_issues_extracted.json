@@ -1,0 +1,55 @@
+[
+  {
+    "url": "https://www.ux4g.gov.in/case-studies/ux4g-mAadhaar.php",
+    "publish_date": null,
+    "issues": [
+      "Additionally, it aids users in locating the nearest Enrollment Center, ensuring a comprehensive and user-friendly experience in managing Aadhaar details.\n\nObjective\n\nThe objective is to comprehensively evaluate the mAadhaar application, identifying and resolving issues like unclear home screens, suboptimal responsiveness and design inconsistencies.",
+      "It is imperative to rectify these issues to establish a cohesive and user-friendly interface in mAadhaar, guaranteeing a smooth and gratifying interaction for all users.\n\nUsability Study Findings\n\nThe mAadhaar application faces usability challenges, including issues with early visibility, UI design, mobile responsiveness, map features, advanced search, side menu organization, profile addition, OTP input boxes, and color consistency.",
+      "(Inconsistent Color for Resident Consent CTA Button)\n\nAs a result, the summarized usability study identifies issues with early visibility, UI design, mobile responsiveness, map features, advanced search functionality, side menu organization, profile addition, OTP input boxes and color consistency.",
+      "Raj seeks an mAadhaar experience that caters to users in low-connectivity areas, with an improved map feature and a streamlined side menu for a more accessible and user-friendly interface.\n\nHis challenge lies in the application's limited features in the map on the Enrollment Center, hindering his ability to efficiently locate the nearest center.\n\nWe chose Priya, a 32-year-old professional and Aadhaar cardholder who has issues with the home screen and an outdated UI design.\n\nPriya, a 32-year-old professional and Aadhaar cardholder, installs the mAadhaar application seeking convenient access to Aadhaar services.",
+      "Mobile responsiveness issues on the Appointment Portal further frustrate Priya and the color inconsistency during the resident consent process disrupts visual harmony.\n\n\"I am Priya, an Aadhaar cardholder seeking convenience through the mAadhaar app.",
+      "I desire a platform that aligns with established UI standards for clarity and ease of use.\"\n\nPriya faces challenges with the mAadhaar app, including a lack of a distinctive home screen, non-intuitive design elements impacting Aadhaar service accessibility, difficulties in profile management and issues with mobile responsiveness and color consistency."
+    ]
+  },
+  {
+    "url": "https://maadhaar.en.softonic.com/iphone",
+    "publish_date": null,
+    "issues": [
+      "Despite providing numerous valuable features, some users have raised concerns about bugs and glitches in this app.",
+      "A significant drawback is the persistent issue of the screen continuously loading and crashing.",
+      "Furthermore, users have reported difficulties unlocking biometrics and encountering technical issues during login.\n\nSee for yourself\n\nThe mAadhaar app, developed by UIDAI, revolutionizes Aadhaar access for Indian citizens, ensuring on-the-go convenience.",
+      "Despite its merits, user complaints about bugs and login issues highlight areas for improvement."
+    ]
+  },
+  {
+    "url": "https://www.reddit.com/r/nri/comments/1c4rluz/aadhar_enrollment_process_as_nri/",
+    "publish_date": null,
+    "issues": [
+      "As an adult NRI whose family shifted to India after I graduated undergrad from US, I’ve been facing a lot of issues enrolling for Aadhaar.\n\nIn March 2024, I enrolled for the second time with updated address proof for our current residential address in India but it’s been stuck in processing and address verification stage since.\n\nIs there anyone I can speak to/anything I can do to speed up the process?\n\nupdate: apparently the Aadhaar system takes 180+ days for 18+ adults trying to enroll for the first time 🤡"
+    ]
+  },
+  {
+    "url": "https://lawforeverything.com/maadhaar-app/",
+    "publish_date": "2025-03-26T09:09:45+00:00",
+    "issues": [
+      "As a result, you can remain confident in your identification process with quick and efficient verification that cannot be misused, secured by this sharing mechanism.",
+      "Moreover, while installing, app generates a password so even if the device is lost or stolen, the Aadhaar details cannot be accessed.\n\nMulti-Profile Management\n\nOne of the app’s standout features is its ability to store multiple Aadhaar profiles.",
+      "These functions allow you to integrate all together to manage your digital identity, saving time and effort on a daily basis.\n\nTroubleshooting Common mAadhaar App Issues\n\nLogin And Authentication Issues\n\nOne of the most frequent problem that mAadhaar App users face is logging in.",
+      "This may be caused by app bugs, network problems, or issues with your password, per user reports.",
+      "In case you are having problems logging in, first check your internet connection to make sure it is stable.",
+      "After that try clearing app cache; this can often help solve temporary glitches.",
+      "If the problem continues, check to see if the app has been updated to the most recent version since developers will often issue corrections to known bugs.\n\nBiometric Authentication Errors\n\nYet another challenge is biometric authentication failure.",
+      "If you continue to face biometric issues, you can take help of these other options or visit an Aadhaar enrollment center for updating your biometric data.\n\nData Security and Privacy Concerns\n\nA lot of users are concerned about the safety of their personal data in mAadhaar App.",
+      "To address these issues, the government has introduced stringent access controls, encryption methods, and periodic security audits.",
+      "As a user you can protect your data better by not sharing your Aadhaar information with someone else without verification, and avoid uploading your Aadhaar online unnecessarily.\n\nResolving Internal Server Errors\n\nIf you receive an internal server error message while using the mAadhaar App, please try the following:\n\nRestart your device to clear any temporary system glitches.\n\nEnsure you’re using the latest version of the app.\n\nClear the app’s cache and data.\n\nIf these steps don’t resolve the issue, contact the mAadhaar support team for further assistance."
+    ]
+  },
+  {
+    "url": "https://www.tarento.com/case-studies/transforming-user-experience-to-improving-user-adoption-for-uidai-s-maadhaar-app/",
+    "publish_date": null,
+    "issues": [
+      "Mandatory to avail several of the government’s services, UIDAI’s Aadhaar is a 12-digit individual identification number issued that serves as a proof of identity and address, anywhere in India.\n\nOverview\n\nmAadhaar is the official mobile application developed by the UIDAI to provide an interface to Aadhaar Number Holders to carry their demographic information viz.",
+      "However the mAadhaar mobile application saw poor adoption and required a rethink on user engagement, experience and overall usability.\n\nTarento as the partner of choice\n\nEquipped with the experience of delivering large digital transformation programs and the expertise to think through digital user journeys at scale, Tarento partnered with UIDAI to improve the user experience, rating of the app from a 2+ rating to a 4+ rating in a relatively short time frame and accelerate adoption.\n\nChallenges\n\nThe mAadhaar app was faced with several challenges.\n\nPoor ratings\n\nNegative reviews in the digital ecosystems and through word-of-mouth\n\nQuality & usability issues\n\nLow user adoption and engagement\n\nSolution\n\nTarento’s solution approach involved immersing ourselves into both the problem statement as well as the potential solution options."
+    ]
+  }
+]

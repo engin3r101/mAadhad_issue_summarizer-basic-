@@ -1,0 +1,7 @@
+__pycache__/
+.env
+.vscode/
+venv/
+maadhar_issues_extracted.json
+maadhar_issues_report.txt
+private.html
